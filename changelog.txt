@@ -1,0 +1,43 @@
+----------------------------------------------------------------------------------------------------
+Name          : ubx100_flashloader_app_v2.0.0
+Build version : 2.0.0
+Description   : Sample application for the FRDM-MCXN947 for flashing the UBX100 and print the output on
+                a terminal.
+                Contains the binary of the application in .hex format for easy deployment.
+                Contains a python script for creating a header file from a UBX100 hex file. The header
+                file is used by the application as the data source to be flashed to the target UBX100.
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+- Updates
+----------------------------------------------------------------------------------------------------
+* Package renamed to "ubx100_flashloader_app"
+* MCUXPresso project renamed to "frdmmcxn947_ubx100_flashloader_app"
+* Project updated to support UBX100 SDK v5.3.0
+* Project updated to support FRDM-MCXN947 SDK v25.09
+* General code clean-up
+* General debug print updates for clarity
+
+----------------------------------------------------------------------------------------------------
+- New Features
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+- Bug Fixes
+----------------------------------------------------------------------------------------------------
+* Added error return to unhandled CRC calculations during OM-UBX100-001 flashing.
+
+----------------------------------------------------------------------------------------------------
+- Compatibility
+----------------------------------------------------------------------------------------------------
+* The host controller (MCXN947) must use the Host Radio Modem Library v5.3.0 (From UBX100 SDK v5.3.0)
+* The ROM code of UBX100 must contain a flashloader implementation
+* The MCUxpresso project is created in v25.6 [Build 136]
+* The FRDM-MCXN947 SDK used is v25.09.00
+* Application runs on FRDM-MCXN947 development board.
+* Target DUT must be an OM-UBX100-001 board (Rev B is default)
+
+----------------------------------------------------------------------------------------------------
+Known Issues
+----------------------------------------------------------------------------------------------------
+* The python scrip requires the "setuptools" package. A requirement file is provided.

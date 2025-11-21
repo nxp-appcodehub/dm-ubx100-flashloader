@@ -1,0 +1,23 @@
+NXP Software Content Register
+
+Name:             dm-ubx100-flashloader
+Version:          2.0.0
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
+License File:     LICENSE.txt
+Type of Content:  Source code, binaries
+Description:      MCUXpresso project for the FRDM-MCXN947. Showcase how to flash a target OM-UBX100-001. Includes compiled binaries of the application.
+Release location: https://github.com/NXP-APPCODEHUB/dm-ubx100-flashloader
+Origin:           NXP (proprietary)
+                  NXP (BSD-3-clause)
+                  ARM CMSIS v6.1.0(Apache-2.0) - https://github.com/ARM-software/CMSIS_6/releases/tag/v6.1.0
+
+--------------------------------------------
+
+Package           UBX100 Radio Modem Firmware
+Version:          5.3.0
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
+License File:     LICENSE.txt
+Description:      Binary files (.hex, .bin) containing the Radio Modem firmware for the UBX100. Additionally, script files for flashing.
+Origin:           NXP (proprietary)
+
+--------------------------------------------
